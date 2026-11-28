@@ -55,10 +55,9 @@ document.addEventListener("DOMContentLoaded", () => {
   if (!document.querySelector(".site-footer")) {
     const footer = document.createElement("footer");
     
-    footer.className = "site-footer";
-    footer.innerHTML = `
-      <footer class="site" data-i18n="foot"></footer>
-    `;
+    footer.className = "site";
+    footer.setAttribute("data-i18n", "foot");
+    footer.textContent = t("foot");
     document.body.appendChild(footer);
   }
 });
