@@ -58,6 +58,7 @@ function setMode(m) {
   $("t-register").setAttribute("aria-selected", m === "register");
   $("name-box").classList.toggle("hidden", m === "login");
   $("username").required = m === "register";
+  $("confirm_password").required = m === "register";
   $("submit").textContent = t(m === "login" ? "sub_l" : "sub_r");
   $("err").textContent = "";
 }
