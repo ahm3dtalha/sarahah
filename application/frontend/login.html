@@ -26,15 +26,15 @@
       <form id="form">
         <div id="name-box" class="hidden">
           <label for="username" data-i18n="l_u"></label>
-          <input id="username" name="username" autocomplete="username" dir="ltr" placeholder="ahmed_99">
+          <input id="username" name="username" autocomplete="username" dir="ltr" placeholder="example" required>
         </div>
         <label for="email" data-i18n="l_e"></label>
-        <input id="email" name="email" type="email" autocomplete="email" dir="ltr" required>
+        <input id="email" name="email" type="email" autocomplete="email" dir="ltr" placeholder="example@email.com" required>
         <label for="password" data-i18n="l_p"></label>
-        <input id="password" name="password" type="password" minlength="8" autocomplete="current-password" required>
+        <input id="password" name="password" type="password" minlength="8" autocomplete="current-password" placeholder="********" required>
         <div id="name-box" class="hidden">
           <label for="confirm_password" data-i18n="l_p_c"></label>
-          <input id="confirm_password" name="confirm_password" type="password" minlength="8" autocomplete="current-password" required>
+          <input id="confirm_password" name="confirm_password" type="password" minlength="8" autocomplete="current-password" placeholder="********" required>
         </div>
         <p class="err" id="err" role="alert"></p>
         <button class="btn wide" id="submit"></button>
