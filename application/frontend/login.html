@@ -72,6 +72,11 @@ $("form").addEventListener("submit", async e => {
   $("err").textContent = "";
   $("submit").disabled = true;
   const f = Object.fromEntries(new FormData(e.target));
+  if (mode === "register" && f.password !== f.confirm_password) {
+    $("err").textContent = t("pass_mismatch");
+    $("submit").disabled = false;
+    return;
+  }
   try {
     if (mode === "register") {
       await api("/auth/register", { method: "POST",

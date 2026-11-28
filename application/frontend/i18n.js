@@ -13,7 +13,8 @@ const T = {
     foot: "© 2026 صراحة (Sarahah) — تطوير أحمد طلحه. جميع الحقوق محفوظة.",
     tag: "استقبل رسائل صريحة من أشخاص لا تعرفهم.",
     tab_l: "دخول", tab_r: "حساب جديد", l_u: "اسم المستخدم", l_e: "البريد الإلكتروني",l_p_c: "تأكيد كلمة المرور",
-    l_p: "كلمة المرور", sub_l: "دخول", sub_r: "إنشاء الحساب", back: "← الرئيسية"
+    l_p: "كلمة المرور", sub_l: "دخول", sub_r: "إنشاء الحساب", back: "← الرئيسية",
+    pass_mismatch: "كلمتا المرور غير متطابقتين، يرجى المحاولة مرة أخرى."
   },
   en: {
     login: "Log in", dash: "Dashboard", nav_f: "Features", nav_h: "How it works",
@@ -30,7 +31,7 @@ const T = {
     tag: "Receive honest messages from people you don’t know.",
     tab_l: "Log in", tab_r: "Sign up", l_u: "Username", l_e: "Email", l_p_c: "Confirm Password",
     l_p: "Password", sub_l: "Log in", sub_r: "Create account", back: "← Home",
-    
+    pass_mismatch: "Passwords do not match, please try again."
   }
 };
 
