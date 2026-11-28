@@ -32,6 +32,10 @@
         <input id="email" name="email" type="email" autocomplete="email" dir="ltr" required>
         <label for="password" data-i18n="l_p"></label>
         <input id="password" name="password" type="password" minlength="8" autocomplete="current-password" required>
+        <div id="name-box" class="hidden">
+          <label for="confirm_password" data-i18n="l_p_c"></label>
+          <input id="confirm_password" name="confirm_password" type="password" minlength="8" autocomplete="current-password" required>
+        </div>
         <p class="err" id="err" role="alert"></p>
         <button class="btn wide" id="submit"></button>
       </form>

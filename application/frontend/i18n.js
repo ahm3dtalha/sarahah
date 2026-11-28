@@ -12,7 +12,7 @@ const T = {
     h_t: "ثلاث خطوات فقط", s1: "أنشئ حسابك", s2: "شارك رابطك", s3: "اقرأ الرسائل",
     foot: "© 2026 صراحة (Sarahah) — تطوير أحمد طلحه. جميع الحقوق محفوظة.",
     tag: "استقبل رسائل صريحة من أشخاص لا تعرفهم.",
-    tab_l: "دخول", tab_r: "حساب جديد", l_u: "اسم المستخدم", l_e: "البريد الإلكتروني",
+    tab_l: "دخول", tab_r: "حساب جديد", l_u: "اسم المستخدم", l_e: "البريد الإلكتروني",l_p_c: "تأكيد كلمة المرور",
     l_p: "كلمة المرور", sub_l: "دخول", sub_r: "إنشاء الحساب", back: "← الرئيسية"
   },
   en: {
@@ -28,8 +28,9 @@ const T = {
     h_t: "Just three steps", s1: "Create your account", s2: "Share your link", s3: "Read your messages",
     foot: "© 2026 Sarahah — Developed by Ahmed Talha. All rights reserved .",
     tag: "Receive honest messages from people you don’t know.",
-    tab_l: "Log in", tab_r: "Sign up", l_u: "Username", l_e: "Email",
-    l_p: "Password", sub_l: "Log in", sub_r: "Create account", back: "← Home"
+    tab_l: "Log in", tab_r: "Sign up", l_u: "Username", l_e: "Email", l_p_c: "Confirm Password",
+    l_p: "Password", sub_l: "Log in", sub_r: "Create account", back: "← Home",
+    
   }
 };
 
