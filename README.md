@@ -246,7 +246,7 @@ docker compose down
   <a href="https://facebook.com/ahm3dtalha" title="Facebook"><img src="https://img.icons8.com/fluency/48/facebook-new.png" alt="Facebook" width="48" height="48" style="border-radius:50%"></a>
   <a href="https://instagram.com/ahm3d_talha" title="Instagram"><img src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram" width="48" height="48" style="border-radius:50%"></a>
   <a href="https://x.com/ahm3d_talha" title="X"><img src="https://img.icons8.com/fluency/48/twitterx--v1.png" alt="X" width="48" height="48" style="border-radius:50%"></a>
-  <a href="https://www.threads.net/@ahm3d_talha" title="Threads"><img src="https://cdn.simpleicons.org/threads/000000" alt="Threads" width="48" height="48" style="border-radius:50%;background:#fff;padding:6px"></a>
+  <a href="https://www.threads.net/@ahm3d_talha" title="Threads"><img src="https://cdn.simpleicons.org/threads/000000" alt="Threads" width="48" height="48" style="border-radius:50%"></a>
   <a href="https://www.tiktok.com/@ahm3d_talha" title="TikTok"><img src="https://img.icons8.com/fluency/48/tiktok.png" alt="TikTok" width="48" height="48" style="border-radius:50%"></a>
   <a href="https://wa.me/+249112245469" title="WhatsApp"><img src="https://img.icons8.com/fluency/48/whatsapp.png" alt="WhatsApp" width="48" height="48" style="border-radius:50%"></a>
 </p>
