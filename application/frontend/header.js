@@ -54,10 +54,24 @@
 document.addEventListener("DOMContentLoaded", () => {
   if (!document.querySelector(".site-footer")) {
     const footer = document.createElement("footer");
-    
-    footer.className = "site";
-    footer.setAttribute("data-i18n", "foot");
-    footer.textContent = t("foot");
+    footer.className = "site site-footer";
+
+    const socialLinks = `
+      <div class="footer-social" aria-label="Social links">
+        <a href="https://www.linkedin.com/in/ahm3dtalha/" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/fluency/48/linkedin.png" alt="LinkedIn"></a>
+        <a href="mailto:ahm3dtalha331@gmail.com" title="Email" aria-label="Email"><img src="https://img.icons8.com/fluency/48/gmail.png" alt="Email"></a>
+        <a href="https://facebook.com/ahm3dtalha" title="Facebook" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/fluency/48/facebook-new.png" alt="Facebook"></a>
+        <a href="https://instagram.com/ahm3d_talha" title="Instagram" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram"></a>
+        <a href="https://x.com/ahm3d_talha" title="X" aria-label="X" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/fluency/48/twitterx--v1.png" alt="X"></a>
+        <a href="https://www.threads.net/@ahm3d_talha" title="Threads" aria-label="Threads" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/threads/000000" alt="Threads" class="threads-icon"></a>
+        <a href="https://www.tiktok.com/@ahm3d_talha" title="TikTok" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/fluency/48/tiktok.png" alt="TikTok"></a>
+        <a href="https://wa.me/249112245469" title="WhatsApp" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/fluency/48/whatsapp.png" alt="WhatsApp"></a>
+      </div>`;
+
+    footer.innerHTML = `
+      <div class="footer-copy" data-i18n="foot">${t("foot")}</div>
+      ${socialLinks}`;
+
     document.body.appendChild(footer);
   }
 });
