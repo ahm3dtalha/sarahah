@@ -239,12 +239,14 @@ docker compose down
 
 **Ahmed Talha**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahm3dtalha/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahm3dtalha331@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/ahm3dtalha)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ahm3d_talha)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ahm3d_talha)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/ahm3d_talha)
+<p align="left">
+  <a href="https://www.linkedin.com/in/ahm3dtalha/" title="LinkedIn"><img src="https://img.icons8.com/fluency/48/linkedin.png" alt="LinkedIn" width="48" height="48" style="border-radius:50%"></a>
+  <a href="mailto:ahm3dtalha331@gmail.com" title="Email"><img src="https://img.icons8.com/fluency/48/gmail.png" alt="Email" width="48" height="48" style="border-radius:50%"></a>
+  <a href="https://facebook.com/ahm3dtalha" title="Facebook"><img src="https://img.icons8.com/fluency/48/facebook-new.png" alt="Facebook" width="48" height="48" style="border-radius:50%"></a>
+  <a href="https://instagram.com/ahm3d_talha" title="Instagram"><img src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram" width="48" height="48" style="border-radius:50%"></a>
+  <a href="https://x.com/ahm3d_talha" title="X"><img src="https://img.icons8.com/fluency/48/twitterx--v1.png" alt="X" width="48" height="48" style="border-radius:50%"></a>
+  <a href="https://wa.me/YOUR_PHONE_NUMBER" title="WhatsApp"><img src="https://img.icons8.com/fluency/48/whatsapp.png" alt="WhatsApp" width="48" height="48" style="border-radius:50%"></a>
+</p>
 
 ## Copyright
 
